@@ -31,9 +31,4 @@ Assets/
 *(Aquí iré anotando los problemas reales que surjan durante el mes y cómo los solucioné).*
 
 ## Cómo probar el proyecto en tu PC
-1. Descarga o clona este repositorio:
-   ```bash
-   git clone https://github.com
-   ```
-2. Ábrelo desde **Unity Hub** usando **Unity 6**.
-3. Ve a la carpeta `Assets/_Project/Scenes/`, abre la escena principal y dale a **Play**.
+1. Haz clic en el botón verde **Code** arriba en esta página y descarga el proyecto en tu computadora.
