@@ -17,14 +17,23 @@ Es un juego de plataformas en 2D desarrollado durante 4 semanas (unas 60 horas d
 - [ ] **Interfaz, sonido y publicación:** Menú principal, efectos de sonido y versión lista para jugar desde el navegador.
 
 ## Organización de carpetas
+
 ```text
 Assets/
-├── _Project/
-│   ├── Art/       # Gráficos, sprites y animaciones
-│   ├── Audio/     # Música y efectos de sonido
-│   ├── Prefabs/   # Elementos reutilizables (jugador, plataformas, cámara)
-│   ├── Scenes/    # Pantallas y niveles del juego
-│   └── Scripts/   # Código del juego dividido por funciones (Jugador, Interfaz, Sistema)
+└── _Project/
+    ├── Art/
+    │   ├── Animations/
+    │   ├── Materials/
+    │   └── Sprites/
+    ├── Audio/
+    │   ├── Music/
+    │   └── SFX/
+    ├── Prefabs/
+    ├── Scenes/
+    └── Scripts/
+        ├── Core/
+        ├── Player/
+        └── UI/
 ```
 
 ## Aprendizajes y retos resueltos
