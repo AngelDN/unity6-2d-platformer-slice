@@ -1,47 +1,39 @@
-# 2D Platformer Vertical Slice — Unity 6
+# 2D Platformer — Unity 6
 
-**Estado del proyecto:** En desarrollo (Sprint 1 de 4 — Arquitectura y Movimiento Base).
+**Estado del proyecto:** En desarrollo (Semana 1 de 4).
 
-**Jugar en el navegador (Itch.io):** *Próximamente (Build WebGL al finalizar Semana 4)*  
-**Motor:** Unity 6 (URP 2D) | **Lenguaje:** C#
+**Jugar en el navegador (Itch.io):** *Disponible al finalizar la Semana 4*  
+**Herramientas:** Unity 6 y C#
 
 ---
 
-## Sobre el Proyecto
-Prototipo jugable (*vertical slice*) desarrollado en un plazo de 4 semanas (~60 horas) con el objetivo de implementar mecánicas responsivas de plataformas en 2D bajo una arquitectura de código limpia, modular y escalable.
+## ¿De qué trata este proyecto?
+Es un juego de plataformas en 2D desarrollado durante 4 semanas (unas 60 horas de trabajo) como pieza de portafolio. El objetivo es crear una experiencia de juego fluida, divertida y bien organizada por dentro, demostrando cómo estructuro un proyecto desde cero hasta su publicación.
 
-## Roadmap y Características Técnicas
-- [ ] **Controlador de Personaje Custom (Físicas 2D):** Movimiento basado en `Rigidbody2D` optimizado para respuesta inmediata.
-- [ ] **Unity Input System:** Mapeo de controles desacoplado mediante eventos de C#, compatible con teclado y gamepad.
-- [ ] **Game Feel & Mecánicas Avanzadas de Salto:**
-  - [ ] *Coyote Time* (margen de gracia al dejar una plataforma).
-  - [ ] *Jump Buffering* (registro anticipado del salto antes de tocar el suelo).
-  - [ ] Gravedad variable (caída más rápida que el ascenso y corte de salto al soltar el botón).
-- [ ] **Arquitectura Desacoplada:** Uso de `ScriptableObjects` para parámetros de física y eventos para comunicar lógica con UI y audio.
-- [ ] **Build WebGL:** Despliegue jugable en navegador.
+## Plan de desarrollo (4 Semanas)
+- [ ] **Movimiento y controles:** Desplazamiento fluido y soporte para teclado y mando.
+- [ ] **Salto responsivo:** Ajustes para que saltar se sienta preciso y cómodo (tiempo de gracia en bordes, respuesta rápida al tocar el suelo y control de altura del salto).
+- [ ] **Diseño de nivel y obstáculos:** Creación de un nivel jugable con plataformas, peligros y puntos de control.
+- [ ] **Interfaz, sonido y publicación:** Menú principal, efectos de sonido y versión lista para jugar desde el navegador.
 
-## Arquitectura del Proyecto
+## Organización de carpetas
 ```text
 Assets/
 ├── _Project/
-│   ├── Art/               # Sprites, materiales y animaciones
-│   ├── Audio/             # SFX y música
-│   ├── Prefabs/           # Jugador, plataformas, cámaras (Cinemachine)
-│   ├── Scenes/            # MainMenu, Level_01
-│   ├── ScriptableObjects/ # Datos de configuración (PlayerStats)
-│   └── Scripts/
-│       ├── Player/        # Movimiento, detección de suelo, estados
-│       ├── Core/          # GameManager, eventos, sistema de respawn
-│       └── UI/            # Controladores de interfaz
+│   ├── Art/       # Gráficos, sprites y animaciones
+│   ├── Audio/     # Música y efectos de sonido
+│   ├── Prefabs/   # Elementos reutilizables (jugador, plataformas, cámara)
+│   ├── Scenes/    # Pantallas y niveles del juego
+│   └── Scripts/   # Código del juego dividido por funciones (Jugador, Interfaz, Sistema)
 ```
 
-## Retos Técnicos y Soluciones
-*(Esta sección se documentará con problemas reales resueltos durante el desarrollo).*
+## Aprendizajes y retos resueltos
+*(Aquí iré anotando los problemas reales que surjan durante el mes y cómo los solucioné).*
 
-## Cómo ejecutar el proyecto localmente
-1. Clona este repositorio:
+## Cómo probar el proyecto en tu PC
+1. Descarga o clona este repositorio:
    ```bash
    git clone https://github.com
    ```
-2. Abre el proyecto usando **Unity Hub** con la versión **Unity 6000.x**.
-3. Abre la escena principal en `Assets/_Project/Scenes/` y presiona **Play**.
+2. Ábrelo desde **Unity Hub** usando **Unity 6**.
+3. Ve a la carpeta `Assets/_Project/Scenes/`, abre la escena principal y dale a **Play**.
