@@ -20,20 +20,16 @@ Es un juego de plataformas en 2D desarrollado durante 4 semanas (unas 60 horas d
 
 ```text
 Assets/
-└── _Project/
-    ├── Art/
-    │   ├── Animations/
-    │   ├── Materials/
-    │   └── Sprites/
-    ├── Audio/
-    │   ├── Music/
-    │   └── SFX/
-    ├── Prefabs/
-    ├── Scenes/
-    └── Scripts/
-        ├── Core/
-        ├── Player/
-        └── UI/
+├── _Project/
+│   ├── Art/               # Sprites, materiales y animaciones
+│   ├── Audio/             # SFX y música
+│   ├── Prefabs/           # Jugador, plataformas, cámaras (Cinemachine)
+│   ├── Scenes/            # MainMenu, Level_01
+│   ├── ScriptableObjects/ # Datos de configuración (PlayerStats)
+│   └── Scripts/
+│       ├── Player/        # Movimiento, detección de suelo, estados
+│       ├── Core/          # GameManager, eventos, sistema de respawn
+│       └── UI/            # Controladores de interfaz
 ```
 
 ## Aprendizajes y retos resueltos
