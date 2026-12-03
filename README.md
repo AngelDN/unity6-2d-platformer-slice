@@ -19,17 +19,19 @@ Es un juego de plataformas en 2D desarrollado durante 4 semanas (unas 60 horas d
 ## Organización de carpetas
 
 ```text
+
 Assets/
-├── _Project/
-│   ├── Art/               # Sprites, materiales y animaciones
-│   ├── Audio/             # SFX y música
-│   ├── Prefabs/           # Jugador, plataformas, cámaras (Cinemachine)
-│   ├── Scenes/            # MainMenu, Level_01
-│   ├── ScriptableObjects/ # Datos de configuración (PlayerStats)
-│   └── Scripts/
-│       ├── Player/        # Movimiento, detección de suelo, estados
-│       ├── Core/          # GameManager, eventos, sistema de respawn
-│       └── UI/            # Controladores de interfaz
+└── _Project/
+    ├── Scenes/
+    │   ├── Level01/       # Level01
+    ├── Scripts/
+    │   ├── Core/          # GameManager, eventos, sistema de respawn
+    │   ├── Player/        # Movimiento, detección de suelo, estados
+    │   └── UI/            # Controladores de interfaz
+    ├── Prefabs/           # Jugador, plataformas, cámaras (Cinemachine)
+    ├── Art/               # Materiales, animaciones, imagenes
+    ├── Audio/             # SFX y música
+    └── Settings/          
 ```
 
 ## Aprendizajes y retos resueltos
